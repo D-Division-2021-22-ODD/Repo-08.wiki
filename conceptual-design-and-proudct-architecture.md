@@ -43,6 +43,9 @@ Table 1: List of all identified functions
 
 
 
-
+## # 4.3 Establishing functions and morphological chart
+|SL.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|01|Tune Detection|Aurdino![](https://th.bing.com/th/id/OIP.R2eY43LhPLBCBD3ijOdHYAAAAA?pid=ImgDet&rs=1)
 
 
