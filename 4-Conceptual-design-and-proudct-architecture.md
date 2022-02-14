@@ -28,7 +28,5 @@ Table 1: List of all identified functions
 
 
 ## 4.4 Generated concepts
-1.|![](https://user-images.githubusercontent.com/97273282/151402517-11e1101c-082a-4060-9eb2-3ac72048e6ce.jpeg)|
-2.|![](https://user-images.githubusercontent.com/97273282/151402656-d1f7a7f7-f2dc-416e-9618-1fbb6463c857.jpeg)|
-3.|![](https://user-images.githubusercontent.com/97273282/151404286-39d08269-2d2d-4733-a9bb-e02cf8517499.jpg)|
-4.![](https://user-images.githubusercontent.com/97273282/151492927-09fb11ae-a5d6-4f00-8c9d-7d9ba64e9c2c.png)|
+1.![](https://drive.google.com/file/d/1EW1Tv0y1W5EoSPRlcv3ENdwO9MjV8dSG/view?usp=drivesdk)
+2.![](https://drive.google.com/file/d/1EbHsfANhOO4472fIT_pVIj-kGgthuuY0/view?usp=drivesdk)
