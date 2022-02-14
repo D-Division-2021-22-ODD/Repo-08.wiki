@@ -29,5 +29,8 @@ Table 1: List of all identified functions
 ## 4.4 Generated concepts
 1.
 ![IMG-20220214-WA0030](https://user-images.githubusercontent.com/97299645/153913048-c72eb4d9-55cb-4ca0-9615-8d5b64c65aad.jpg)
+2.
+![IMG-20220214-WA0030](https://user-images.githubusercontent.com/97299645/153913310-6c2b5435-f3f2-488c-b585-143946db4ac1.jpg)
+
 
 
