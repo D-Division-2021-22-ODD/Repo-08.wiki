@@ -1,4 +1,3 @@
-# 4. Conceptual Design and Product Architecture
 ## 4.1 Establishing Functions
 Table 1: List of all identified functions
 
