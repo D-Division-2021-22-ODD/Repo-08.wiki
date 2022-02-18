@@ -15,9 +15,7 @@ Table 1: List of all identified functions
 
 
 ## 4.2 Function Tree
-![WhatsApp Image 2022-02-14 at 11 23 21 PM](https://user-images.githubusercontent.com/97299645/153920159-d96b8ef3-7dde-40c7-b65a-799941b69969.jpeg)
-
-
+file:///C:/Users/ASHOK%20KUAMAR/Documents/piano%20project.pdf
 ## 4.3 Establishing functions and morphological chart
 |SL.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
