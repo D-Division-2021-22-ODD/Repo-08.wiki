@@ -10,4 +10,4 @@
 |-|-------|------|------------------|-|-------    |0.97kg|
 |7|Conveyer belt|Rubber sheets|length=160cm,Width=20cm,Thickness=0.2cm|1|stiching|0.97kg|
 |8|PVC pipe|PVC|34cm length,inner diameter=3cm,outer diameter=3.5cm|2|--------|0.24kg|
-|9|shatf connector|Aluminium|5mm shaft hole ,outer diameter=20mm|1|-----|0.1kg|
+|9|shaft connector|Aluminium|5mm shaft hole ,outer diameter=20mm|1|-----|0.1kg|
