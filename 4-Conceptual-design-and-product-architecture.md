@@ -31,7 +31,8 @@ Table 1: List of all identified functions
 ### Design 2
 ![IMG-20220214-WA0033](https://user-images.githubusercontent.com/97299645/153913519-b7ac525b-f20f-4d4d-947e-dc1515a4ee8d.jpg)
 ### Design 3
-![WhatsApp Image 2022-02-15 at 1 00 30 PM](https://user-images.githubusercontent.com/97299645/154019554-146be820-1a22-48c4-9f97-742840e373a9.jpeg)
+![WhatsApp Image 2022-03-31 at 5 30 30 PM (1)](https://user-images.githubusercontent.com/97299645/161050519-a06309ae-5af6-4004-9cc6-126245b644de.jpeg)
+
 ### Design 4
 ![Screenshot 2022-02-16 at 4 21 40 PM (1)](https://user-images.githubusercontent.com/97299645/154317703-1bfc3513-08e8-4516-965c-33d1d4c7df63.png)
 
